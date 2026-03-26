@@ -1,8 +1,12 @@
 import java.awt.EventQueue;
 
 import javax.swing.JFrame;
+import javax.swing.JOptionPane;
 import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
+import javax.swing.JButton;
+import java.awt.event.ActionListener;
+import java.awt.event.ActionEvent;
 
 public class GuiGit extends JFrame {
 
@@ -35,6 +39,15 @@ public class GuiGit extends JFrame {
 		contentPane.setBorder(new EmptyBorder(5, 5, 5, 5));
 		setContentPane(contentPane);
 		contentPane.setLayout(null);
+		
+		JButton btnHola = new JButton("Saludo");
+		btnHola.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				JOptionPane.showMessageDialog(null, "HOLA, HELLO");
+			}
+		});
+		btnHola.setBounds(153, 99, 89, 23);
+		contentPane.add(btnHola);
 
 	}
 
